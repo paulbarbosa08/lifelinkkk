@@ -1,0 +1,199 @@
+/* =========================================
+   Recipient Form - Modern Grid Layout (Blue Theme)
+   ========================================= */
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* --- Header & Nav --- */
+.form-header {
+  background: white;
+  padding: 20px 0;
+  border-bottom: 2px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.header-left { display: flex; align-items: center; gap: 20px; }
+.back-icon { width: 30px; height: 30px; transform: rotate(0deg); filter: grayscale(1); }
+.form-logo { width: 120px; height: auto; }
+
+.header-titles { text-align: right; }
+.main-title { font-size: 32px; font-weight: 900; margin: 0; }
+
+/* THEME: Blue Text */
+.blue-text { color: #4AA8D0; }
+
+.sub-header { font-weight: 600; color: #666; margin: 0; }
+
+/* --- Wrapper --- */
+.form-wrapper {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.intro-box {
+  background: #f3f1ef;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  border-left: 5px solid #4AA8D0; /* Blue Border */
+  font-weight: 500;
+}
+
+/* --- Form Sections --- */
+.form-section {
+  background: white;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 30px;
+  border: 1px solid #eee;
+  display: block; 
+}
+
+/* Step Titles */
+.inner-step-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #4AA8D0; /* Blue Title */
+  margin-bottom: 20px;
+  display: block;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* --- Grid System --- */
+.grid-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group { flex: 1; display: flex; flex-direction: column; }
+.form-group.full-width { flex: 100%; }
+.form-group.two-thirds { flex: 2; }
+.form-group.one-third { flex: 1; }
+
+/* --- Inputs --- */
+label { font-weight: 700; margin-bottom: 8px; color: #444; }
+
+input, select, textarea {
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #4AA8D0; /* Blue Focus */
+}
+
+small { color: #aaa; margin-top: 5px; font-style: italic; }
+
+/* --- Pledge Area --- */
+.pledge-area {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+  border: 1px solid #eee;
+}
+
+.signature-box {
+  margin-top: 20px;
+  padding: 20px;
+  border: 2px dashed #ccc;
+  border-radius: 15px;
+}
+
+/* --- Actions --- */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 0 100px;
+}
+
+.right-actions { display: flex; gap: 15px; }
+
+/* Buttons */
+button {
+  padding: 15px 30px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button Colors */
+.btn-gray { background: #888; color: white; border-radius: 25px; font-size: 20px; }
+.btn-olive { background: #9e9e52; color: white; border-radius: 25px; font-size: 20px; }
+
+/* THEME: Blue Buttons */
+.btn-blue-solid {
+  background: #4AA8D0; 
+  color: white; 
+  border-radius: 25px; 
+  font-family: 'Inter', sans-serif; 
+  font-weight: 700; 
+  font-size: 20px; 
+  cursor: pointer; 
+  transition: background 0.2s;
+
+  /* Layout Fix for Link Buttons */
+  display: inline-flex;       
+  justify-content: center;    
+  align-items: center;        
+  text-decoration: none;      
+  border: none;               
+  padding: 15px 30px;         
+  height: auto;               
+}
+
+.btn-blue-outline {
+    background: transparent;
+    border: 2px solid #4AA8D0;
+    color: #4AA8D0;
+    font-size: 16px;
+}
+
+button:hover, .btn-blue-solid:hover { opacity: 0.8; transform: translateY(-2px); }
+
+/* --- Footer --- */
+.main-footer {
+  height: 80px;
+  background: #4AA8D0; /* Blue Footer */
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .grid-row { flex-direction: column; }
+  .header-titles { display: none; }
+  .form-actions { flex-direction: column; gap: 20px; }
+}

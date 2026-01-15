@@ -1,0 +1,115 @@
+/* public/frontend/css/view.css */
+
+body, html {
+    margin: 0; 
+    padding: 0; 
+    width: 100%; 
+    min-height: 100vh;
+    font-family: 'Inter', Helvetica, Arial, sans-serif;
+    background-color: #ffffff; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+}
+
+.main-layout {
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    max-width: 1300px; /* Increased from 1200px to allow more horizontal space */
+    margin: 0 auto; 
+    padding: 40px; 
+    gap: 60px; 
+    width: 100%;
+}
+
+.forward-icon {
+    width: 40px; 
+    height: 40px; 
+    position: fixed; 
+    top: 40px; 
+    left: 40px;
+    cursor: pointer; 
+    transition: transform 0.3s ease; 
+    z-index: 100;
+}
+
+.forward-icon img { 
+    width: 100%; 
+    height: auto; 
+    transform: rotate(180deg); 
+}
+
+.view-header { 
+    font-size: 48px; 
+    font-weight: 800; 
+    color: #225225; 
+    margin-bottom: 30px; 
+}
+
+.info-card { 
+    background-color: #f9f9f9; 
+    padding: 30px; 
+    border-radius: 20px; 
+    border-left: 5px solid #225225; 
+    margin-bottom: 40px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    width: 100%; /* Ensures it fills the expanded layout width */
+    max-width: 650px; /* Explicitly wider container to keep text from feeling cramped */
+}
+
+/* Vertical spacing between items */
+.info-item { 
+    font-size: 20px; 
+    margin-bottom: 22px; /* Slightly increased for better vertical breathing room */
+    display: flex; 
+    align-items: baseline;
+}
+
+.info-item:last-child {
+    margin-bottom: 0; 
+}
+
+/* Horizontal spacing between label and value */
+.label { 
+    font-weight: 700; 
+    color: #225225; 
+    min-width: 220px; /* Increased min-width so values don't sit too close to labels */
+    display: inline-block;
+}
+
+.value { 
+    color: #333; 
+}
+
+/* Status-specific coloring */
+.status-cleared { 
+    color: #28a745; 
+    font-weight: 700; 
+}
+
+.status-pending { 
+    color: #d39e00; 
+    font-weight: 700; 
+}
+
+.back-button {
+    display: inline-block; 
+    background-color: #225225; 
+    color: white; 
+    text-decoration: none; 
+    padding: 15px 40px; 
+    border-radius: 30px; 
+    font-weight: 600; 
+    transition: 0.3s;
+}
+
+.back-button:hover { 
+    background-color: #1a3e1c; 
+    transform: translateY(-2px); 
+}
+
+@keyframes fadeIn { 
+    from { opacity: 0; transform: translateY(20px); } 
+    to { opacity: 1; transform: translateY(0); } 
+}
